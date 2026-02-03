@@ -1,0 +1,15 @@
+streamlit
+numpy
+rasterio
+matplotlib
+plotly
+folium
+streamlit-folium
+qrcode
+pillow
+pyproj
+proj
+streamlit_plotly_events
+geopandas
+shapely
+requests
