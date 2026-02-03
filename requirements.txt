@@ -13,3 +13,4 @@ streamlit_plotly_events
 geopandas
 shapely
 requests
+gdown
